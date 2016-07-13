@@ -1,3 +1,3 @@
-[[Home]]
-[[Login]]
-[[Registration]]
+- [[Home]]
+- [[Login]]
+- [[Registration]]
